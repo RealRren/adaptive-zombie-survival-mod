@@ -7,7 +7,7 @@ to get through it.
 
 - **Modrinth:** https://modrinth.com/mod/adaptive-zombie-survival
 - **Here:** [download/azs-a204635.jar](download/azs-a204635.jar) (version 0.1.0-beta.1), also attached to the
-  [latest release](../../releases/latest).
+  [releases page](../../releases).
   SHA-256: `15c409057322190b3614beaaa40367546483003bdab2949a40f27a66d53ca689`
 
 This repository holds the release jar and the player documentation only. The source code is not public.
